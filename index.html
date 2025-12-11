@@ -6,10 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
   
   <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
 
   <style>
     :root {
@@ -233,9 +235,11 @@
         <a class="btn" href="https://wa.me/966510128214">
           <i class="fa-brands fa-whatsapp"></i> واتساب
         </a>
-        <a class="btn" href="#" id="shareBtn">
-          <i class="fa-solid fa-share-nodes"></i> مشاركة
-        </a>
+        
+<a class="btn" href="co2.vcf"  download>
+  <i class="fa-solid fa-address-card"></i> حفظ جهة الاتصال
+</a>
+
         <a class="btn" href="mailto:h.zain@aqarati.com.sa">
           <i class="fa-solid fa-envelope"></i> البريد
         </a>
@@ -259,28 +263,7 @@
   </div>
 
   <!-- ✅ سكربت المشاركة المتوافق مع جميع الأجهزة -->
-  <script>
-    (function () {
-      var shareBtn = document.getElementById('shareBtn');
-      if (!shareBtn) return;
-
-      shareBtn.addEventListener('click', function (e) {
-        e.preventDefault();
-
-        var shareData = {
-          title: 'بطاقة أ. حامد بن محمد الزين',
-          text: 'بطاقة تواصل',
-          url: window.location.href
-        };
-
-        if (navigator.share) {
-          navigator.share(shareData).catch(function () {});
-        } else {
-          alert('يمكنك نسخ الرابط من شريط العنوان ومشاركته يدويًا.');
-        }
-      });
-    })();
-  </script>
+  
 
 </body>
 </html>
